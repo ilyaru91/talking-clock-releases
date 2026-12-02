@@ -8,4 +8,4 @@
 со страницы [последнего выпуска](https://github.com/ilyaru91/talking-clock-releases/releases/latest)
 и запустите его. Права администратора не нужны. Установленные часы обновляются сами.
 
-Записи Биг-Бена - с Freesound, лицензия CC0.
+Записи Биг-Бена - канал BigBenChime на YouTube.
